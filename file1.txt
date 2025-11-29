@@ -1,1 +1,2 @@
 This is my first GitHub file.
+Added new content to file1 for update test.
