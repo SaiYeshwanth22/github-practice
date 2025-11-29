@@ -1,1 +1,2 @@
 Exploring Git commands
+Another line to test diff command.
