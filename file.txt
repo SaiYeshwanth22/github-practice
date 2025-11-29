@@ -1,3 +1,4 @@
 Exploring Git commands
 Another line to test diff command.
 This line is added in chapter-two branch.
+This line is added in chapter-two branch.
